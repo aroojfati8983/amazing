@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nadra registration</title>
+</head>
+<body>
+    <h2>NADRA REGISTRATION</h2>
+    <script>
+        //ask user name
+        let name=prompt("Enter your name");
+        console.log(name);
+        //age
+        let age=prompt("Enter your age");
+        while(age<=0 || isNaN(age)){
+            age=prompt("invaild age,Enter a vaild age:");
+        }
+        console.log(age);
+        //ask for province
+        let province=prompt("Enter your province").toLowerCase();
+        if(province==="punjab"){
+            alert ("you are not eligible");
+        }else if (age > 60){
+            alert("refused");
+        }else if (province==="balochistan"){
+            alert("pass");
+        }
+        else{
+            alert("wrong input");
+        }
+        console.log(province);
+    </script>
+</body>
+</html>
